@@ -3,12 +3,12 @@ import { getFirestore } from "firebase/firestore";
 
 // Replace these values with your group's Firebase project configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyDwghvb8KB8AEDkFDK7t2Ml-drt1V849yI",
-  authDomain: "blog-application-d0dea.firebaseapp.com",
-  projectId: "blog-application-d0dea",
-  storageBucket: "blog-application-d0dea.firebasestorage.app",
-  messagingSenderId: "678873437469",
-  appId: "1:678873437469:web:3ee1b0e5253a5ba49afdf4"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID
 };
 
 const app = initializeApp(firebaseConfig);
